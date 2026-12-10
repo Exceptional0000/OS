@@ -1,0 +1,6 @@
+a:
+  cmd: 'echo A'
+  needs: [b]
+b:
+  cmd: 'echo B'
+  needs: [a]

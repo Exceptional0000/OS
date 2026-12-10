@@ -1,0 +1,13 @@
+start:
+  cmd: 'echo Start'
+fast:
+  cmd: 'echo Fast'
+  needs: [start]
+  barrier: pair
+slow:
+  cmd: 'sleep 1; echo Slow'
+  needs: [start]
+  barrier: pair
+finish:
+  cmd: 'echo Finish'
+  needs: [fast]
